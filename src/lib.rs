@@ -109,7 +109,6 @@ pub struct $ty<T = $output_ty, A = $crate::BitArr![for $max - 1, in $arr_ty]> {
 
 #[cfg(test)]
 mod tests {
-    use super::*;
     use proptest::prelude::*;
 
     sequential_id_alloc!(SequentialIdAllocU8, u8, 256, u8);
